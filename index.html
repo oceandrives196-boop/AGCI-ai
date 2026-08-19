@@ -1,106 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About - AGCI</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGCI AI - Intelligent Guide</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>body{font-family:'Inter',sans-serif}.heading-font{font-family:'Playfair Display',serif}</style>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Inter',sans-serif;background:#0a0a0f}
+.heading-font{font-family:'Playfair Display',serif}
+.glass{background:rgba(255,255,255,0.06);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1)}
+.ai-bubble{background:linear-gradient(135deg,rgba(75,23,110,0.35),rgba(200,156,46,0.12));border:1px solid rgba(200,156,46,0.18)}
+.user-bubble{background:linear-gradient(135deg,#C89C2E,#E8B94D);color:#2D0F44}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:#E8B94D;animation:bounce 1.4s infinite}
+.dot:nth-child(2){animation-delay:0.2s}.dot:nth-child(3){animation-delay:0.4s}
+@keyframes bounce{0%,80%,100%{transform:scale(0.6);opacity:0.4}40%{transform:scale(1);opacity:1}}
+.quick:hover{background:rgba(255,255,255,0.12);border-color:rgba(232,185,77,0.3)}
+</style>
 </head>
-<body class="bg-[#fefcf8]">
-<nav class="h-20 px-6 flex items-center justify-between bg-white border-b border-gray-100 sticky top-0 z-50">
-<a href="https://agci.org.ng" class="flex items-center gap-3"><img src="https://i.postimg.cc/59h1DHFV/file-000000000a3071f48c2ca3e54f69a60a.png" class="h-10"><span class="font-bold heading-font text-gray-900">AGCI</span></a>
-<div class="hidden lg:flex gap-8 text-sm"><a href="https://agci.org.ng" class="text-gray-600 hover:text-[#C89C2E]">Home</a><a href="about.html" class="text-[#C89C2E] font-semibold">About</a><a href="https://library.agci.org.ng" class="text-gray-600 hover:text-[#C89C2E]">Library</a><a href="https://give.agci.org.ng" class="text-gray-600 hover:text-[#C89C2E]">Give</a><a href="https://agci.org.ng#contact" class="text-gray-600">Contact</a></div>
-<a href="https://ai.agci.org.ng/" target="_blank" class="hidden lg:flex px-5 py-2 rounded-full bg-gradient-to-r from-[#4B176E] to-[#C89C2E] text-white text-xs font-semibold"><i class="fas fa-brain mr-1"></i> AGCI AI</a>
-<a href="https://agci.org.ng" class="lg:hidden w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center"><i class="fas fa-arrow-left"></i></a>
+<body class="min-h-screen flex flex-col">
+<nav class="h-16 px-6 flex items-center justify-between border-b border-white/10 bg-black/40 backdrop-blur-xl sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<a href="https://library.agci.org.ng" class="flex items-center gap-3"><img src="https://i.postimg.cc/59h1DHFV/file-000000000a3071f48c2ca3e54f69a60a.png" class="h-8"><span class="text-white font-bold heading-font">AGCI</span></a>
+<div class="w-px h-6 bg-white/20 mx-2"></div>
+<div class="flex items-center gap-2.5"><div class="w-8 h-8 rounded-full bg-gradient-to-br from-[#C89C2E] to-[#7C3AED] flex items-center justify-center"><i class="fas fa-brain text-white text-[14px]"></i></div><div><p class="text-white font-semibold text-sm leading-none">AGCI AI</p><p class="text-[#E8B94D] text-[10px] tracking-widest uppercase flex items-center gap-1.5"><span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span> Online • Smarter Guide</p></div></div>
+</div>
+<div class="flex items-center gap-3"><a href="https://library.agci.org.ng" class="w-9 h-9 rounded-full glass flex items-center justify-center text-white hover:bg-white/10"><i class="fas fa-times text-[12px]"></i></a></div>
 </nav>
 
-<header class="relative bg-[#0f0f13] text-white py-24 px-6 overflow-hidden">
-<img src="https://i.postimg.cc/wvMDm461/FB-IMG-1783980016590.jpg" class="absolute inset-0 w-full h-full object-cover opacity-20">
-<div class="absolute inset-0 bg-gradient-to-t from-[#0f0f13] via-[#0f0f13]/80 to-transparent"></div>
-<div class="relative max-w-5xl mx-auto text-center">
-<span class="text-[#E8B94D] tracking-[0.4em] uppercase text-xs font-semibold">Our Journey</span>
-<h1 class="heading-font text-5xl md:text-6xl font-bold mt-4">The Story of AGCI</h1>
-<p class="text-gray-300 mt-6 max-w-2xl mx-auto">From a small fellowship to an international centre where love leads and God reigns.</p>
+<div class="flex-1 flex flex-col lg:flex-row max-w-7xl mx-auto w-full">
+<div class="hidden lg:flex w-80 p-6 flex-col gap-5 border-r border-white/5">
+<div class="glass rounded-2xl p-5">
+<h3 class="text-white font-semibold text-sm mb-3 flex items-center gap-2"><i class="fas fa-brain text-[#E8B94D]"></i> AGCI AI Capabilities</h3>
+<ul class="text-gray-400 text-[11px] leading-relaxed space-y-1.5">
+<li>• Knows AGCI mission, vision, philosophy</li>
+<li>• Opens Bible & Hymn Book for you</li>
+<li>• Service times, location, beliefs</li>
+<li>• Spiritual guidance & prayer</li>
+<li>• Library & resources</li>
+</ul>
 </div>
-</header>
-
-<section class="py-20 px-6 max-w-5xl mx-auto">
-<div class="grid md:grid-cols-12 gap-12">
-<div class="md:col-span-4">
-<div class="sticky top-28">
-<div class="bg-white rounded-2xl border p-6 shadow-sm">
-<img src="https://i.postimg.cc/15w7XX7Z/FB-IMG-1783980005394.jpg" class="w-full h-56 object-cover rounded-xl mb-6">
-<h3 class="heading-font font-bold text-lg">Dr. Apostle Bosun Paseda</h3>
-<p class="text-[#C89C2E] text-xs tracking-widest uppercase mt-1">Founder & Visionary</p>
-<p class="text-gray-500 text-sm mt-4 leading-relaxed">A man called to reach and disciple the lost, whose obedience birthed a movement.</p>
-<div class="mt-6 flex gap-2">
-<span class="px-3 py-1 rounded-full bg-[#fdf9f0] border text-[10px]">Faith</span>
-<span class="px-3 py-1 rounded-full bg-[#fdf9f0] border text-[10px]">Love</span>
-<span class="px-3 py-1 rounded-full bg-[#fdf9f0] border text-[10px]">Discipleship</span>
+<div class="space-y-2">
+<p class="text-[10px] tracking-[0.2em] uppercase text-gray-500 font-semibold px-2">Quick Questions</p>
+<button onclick="askQuick('What is AGCI mission, vision and philosophy?')" class="quick w-full text-left glass rounded-xl p-3 transition text-gray-300 text-xs border border-transparent"><i class="fas fa-bullseye text-[#C89C2E] mr-2"></i> Mission, Vision & Philosophy</button>
+<button onclick="askQuick('Open Holy Bible')" class="quick w-full text-left glass rounded-xl p-3 transition text-gray-300 text-xs border border-transparent"><i class="fas fa-book-bible text-[#C89C2E] mr-2"></i> Open Holy Bible</button>
+<button onclick="askQuick('Open CAC Hymn Book English')" class="quick w-full text-left glass rounded-xl p-3 transition text-gray-300 text-xs border border-transparent"><i class="fas fa-music text-[#C89C2E] mr-2"></i> Open Hymn Book</button>
+<button onclick="askQuick('What are AGCI service times?')" class="quick w-full text-left glass rounded-xl p-3 transition text-gray-300 text-xs border border-transparent"><i class="fas fa-clock text-[#C89C2E] mr-2"></i> Service Times</button>
+<button onclick="askQuick('Where is AGCI located and how to join?')" class="quick w-full text-left glass rounded-xl p-3 transition text-gray-300 text-xs border border-transparent"><i class="fas fa-map-marker-alt text-[#C89C2E] mr-2"></i> Location & How to Join</button>
+<button onclick="askQuick('What does AGCI believe?')" class="quick w-full text-left glass rounded-xl p-3 transition text-gray-300 text-xs border border-transparent"><i class="fas fa-cross text-[#C89C2E] mr-2"></i> Our Beliefs</button>
 </div>
+<div class="glass rounded-2xl p-4">
+<p class="text-[10px] text-gray-500 uppercase tracking-widest">AGCI Resources</p>
+<div class="mt-3 flex flex-col gap-2">
+<a href="https://englishbible.agci.org.ng/" class="text-[11px] text-[#E8B94D] hover:underline"><i class="fas fa-external-link-alt mr-1.5"></i> English Bible</a>
+<a href="https://agcihymneng.agci.org.ng/" class="text-[11px] text-[#E8B94D] hover:underline"><i class="fas fa-external-link-alt mr-1.5"></i> Hymn Book English 1050</a>
+<a href="https://library.agci.org.ng/" class="text-[11px] text-[#E8B94D] hover:underline"><i class="fas fa-external-link-alt mr-1.5"></i> AGCI Library</a>
 </div>
-<div class="mt-6 bg-[#4B176E] rounded-2xl p-6 text-white">
-<h4 class="font-semibold text-sm">Our Foundation</h4>
-<p class="text-[#E8B94D] text-2xl font-bold heading-font mt-2">Small Fellowship, Big Vision</p>
-</div>
-</div>
-</div>
-
-<div class="md:col-span-8 space-y-16">
-<div>
-<span class="text-[#C89C2E] text-xs tracking-[0.3em] uppercase font-semibold">Chapter One</span>
-<h2 class="heading-font text-3xl font-bold text-gray-900 mt-2">The Humble Beginning</h2>
-<div class="w-16 h-1 bg-[#C89C2E] mt-4"></div>
-<p class="text-gray-600 leading-relaxed mt-6">Agape God's Centre International did not begin with a grand auditorium or a crowd. It began as a small fellowship — a handful of hungry hearts gathered in simplicity, driven by a burden to know Christ and make Him known.</p>
-<p class="text-gray-600 leading-relaxed mt-4">Under the leadership of <strong class="text-gray-900">Dr. Apostle Bosun Paseda</strong>, what started as an intimate gathering for prayer, study of the Word, and genuine fellowship soon became a spiritual home. In those early days, there were no spotlights, only the light of the Word. No stage, only a passion to see the lost found and discipled.</p>
-<p class="text-gray-600 leading-relaxed mt-4">It was in this small room that the DNA of AGCI was formed: Love without hypocrisy. Faith without compromise. A commitment to raising believers who not only hear the Word but live it.</p>
-</div>
-
-<div>
-<span class="text-[#C89C2E] text-xs tracking-[0.3em] uppercase font-semibold">Chapter Two</span>
-<h2 class="heading-font text-3xl font-bold text-gray-900 mt-2">From Fellowship to Centre</h2>
-<div class="w-16 h-1 bg-[#C89C2E] mt-4"></div>
-<p class="text-gray-600 leading-relaxed mt-6">As the fellowship grew, so did the hunger. What God started in a corner could no longer be contained in a corner. People came burdened and left transformed. The sick received strength, the confused received direction, and the lost found home.</p>
-<p class="text-gray-600 leading-relaxed mt-4">God's hand was evident, and <strong class="text-gray-900">Dr. Apostle Bosun Paseda</strong>, obedient to the heavenly vision, led the transition from a small fellowship into a larger expression — <strong class="text-gray-900">Agape God's Centre International</strong>. The name itself was prophetic: Agape — God's unconditional, sacrificial love — would be the centre of all we do, and from that centre, we would reach the nations.</p>
-<div class="mt-8 grid sm:grid-cols-2 gap-4">
-<div class="bg-[#fdf9f0] border border-[#C89C2E]/20 rounded-xl p-5"><i class="fas fa-seedling text-[#C89C2E] mb-3"></i><p class="font-semibold text-sm text-gray-900">Small Fellowship</p><p class="text-xs text-gray-500 mt-1">Prayer, Word, genuine love. Where it all began.</p></div>
-<div class="bg-[#4B176E]/5 border border-[#4B176E]/10 rounded-xl p-5"><i class="fas fa-building text-[#4B176E] mb-3"></i><p class="font-semibold text-sm text-gray-900">International Centre</p><p class="text-xs text-gray-500 mt-1">A global vision to disciple nations for Christ.</p></div>
 </div>
 </div>
 
-<div>
-<span class="text-[#C89C2E] text-xs tracking-[0.3em] uppercase font-semibold">Chapter Three</span>
-<h2 class="heading-font text-3xl font-bold text-gray-900 mt-2">What We Carry Today</h2>
-<div class="w-16 h-1 bg-[#C89C2E] mt-4"></div>
-<p class="text-gray-600 leading-relaxed mt-6">Today, AGCI stands as a testament to what God can do with a yielded vessel. From that small fellowship, we have become a family of believers across branches, committed to the same simple mandate that birthed us.</p>
+<div class="flex-1 flex flex-col h-[calc(100vh-64px)]">
+<div id="chat-box" class="flex-1 overflow-y-auto p-4 md:p-8 space-y-6">
+<div class="flex gap-3 max-w-3xl mx-auto">
+<div class="w-9 h-9 rounded-full bg-gradient-to-br from-[#4B176E] to-[#C89C2E] flex items-center justify-center flex-shrink-0"><i class="fas fa-brain text-white text-sm"></i></div>
+<div class="ai-bubble rounded-2xl rounded-tl-sm p-5 max-w-[85%]">
+<p class="text-white font-semibold text-sm mb-2">Welcome — I am AGCI AI 🧠</p>
+<p class="text-gray-300 text-[13px] leading-relaxed">I am your intelligent guide for Agape God's Centre International.</p>
+<div class="mt-4 space-y-2 text-[12px]">
+<p class="text-gray-400"><span class="text-[#E8B94D] font-semibold">Mission:</span> <em>"Reaching out and discipling the lost for the kingdom of Christ"</em></p>
+<p class="text-gray-400"><span class="text-[#E8B94D] font-semibold">Vision:</span> <em>"To prepare and equip the saints for the works of the ministry and thereby edify the Body of Christ"</em></p>
+<p class="text-gray-400"><span class="text-[#E8B94D] font-semibold">Philosophy:</span> <em>"In essentials, Non-compromise; in Non-essentials, Liberty and in All Things, LOVE"</em></p>
+</div>
+<p class="text-gray-500 text-[11px] mt-4">Try: "Open Bible", "Find hymn 1", "What is AGCI?", "Service times"</p>
+</div>
+</div>
 </div>
 
-<div class="grid sm:grid-cols-3 gap-6 pt-4">
-<div class="bg-white border rounded-2xl p-6 shadow-sm"><div class="w-10 h-10 rounded-full bg-[#A33A3A]/10 flex items-center justify-center mb-4"><i class="fas fa-bullseye text-[#A33A3A] text-sm"></i></div><h4 class="font-bold text-[#A33A3A] text-sm">OUR MISSION</h4><p class="text-gray-600 text-sm italic mt-2 leading-relaxed">"Reaching out and discipling the lost for the kingdom of Christ"</p></div>
-<div class="bg-white border rounded-2xl p-6 shadow-sm"><div class="w-10 h-10 rounded-full bg-green-800/10 flex items-center justify-center mb-4"><i class="fas fa-eye text-green-800 text-sm"></i></div><h4 class="font-bold text-green-800 text-sm">OUR VISION</h4><p class="text-gray-600 text-sm italic mt-2 leading-relaxed">"To prepare and equip the saints for the works of the ministry and thereby edify the Body of Christ"</p></div>
-<div class="bg-white border rounded-2xl p-6 shadow-sm"><div class="w-10 h-10 rounded-full bg-[#C89C2E]/20 flex items-center justify-center mb-4"><i class="fas fa-heart text-[#C89C2E] text-sm"></i></div><h4 class="font-bold text-[#A33A3A] text-sm">OUR PHILOSOPHY</h4><p class="text-gray-600 text-sm italic mt-2 leading-relaxed">"In essentials, Non-compromise; in Non-essentials, Liberty and in All Things, LOVE"</p></div>
+<div class="p-4 md:p-6 border-t border-white/10 bg-black/40 backdrop-blur-xl">
+<div class="max-w-3xl mx-auto">
+<div class="glass rounded-full p-2 flex items-center gap-2">
+<input id="user-input" type="text" placeholder="Ask AGCI AI anything..." class="flex-1 bg-transparent px-5 py-3 text-white placeholder-gray-500 text-sm focus:outline-none">
+<button id="send-btn" class="w-10 h-10 rounded-full bg-gradient-to-br from-[#C89C2E] to-[#E8B94D] flex items-center justify-center text-[#2D0F44] hover:scale-105 transition"><i class="fas fa-paper-plane text-sm"></i></button>
+</div>
+<p class="text-center text-[10px] text-gray-500 mt-3 uppercase tracking-[0.15em]">Powered by AGCI Intelligence</p>
+</div>
+</div>
+</div>
 </div>
 
-<!-- AGCI AI BOX -->
-<div class="bg-gradient-to-br from-[#1a0b2e] via-[#2D0F44] to-[#0f0f13] rounded-2xl p-8 md:p-10 text-white flex flex-col md:flex-row items-center gap-8 border border-[#C89C2E]/20 relative overflow-hidden">
-<div class="absolute top-0 right-0 w-40 h-40 bg-[#C89C2E]/20 rounded-full blur-[50px]"></div>
-<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#C89C2E] to-[#E8B94D] flex items-center justify-center flex-shrink-0 shadow-lg shadow-[#C89C2E]/20 relative">
-<i class="fas fa-brain text-[#2D0F44] text-xl"></i>
-</div>
-<div class="flex-1 relative">
-<span class="text-[#E8B94D] text-[10px] tracking-[0.3em] uppercase font-bold">Meet Our AI Assistant</span>
-<h3 class="heading-font text-2xl font-bold mt-2">Chat with AGCI AI</h3>
-<p class="text-gray-300 text-sm mt-3 leading-relaxed">Have questions about AGCI history, our beliefs, service times or branches? AGCI AI knows everything about our church and is ready to guide you 24/7.</p>
-</div>
-<a href="https://ai.agci.org.ng/" target="_blank" class="relative px-8 py-3 rounded-full bg-gradient-to-r from-[#C89C2E] to-[#E8B94D] text-[#2D0F44] font-bold text-sm whitespace-nowrap shadow-lg hover:scale-[1.03] transition">
-<i class="fas fa-sparkles mr-2"></i> Chat Now
-</a>
-</div>
+<script>
+const chatBox=document.getElementById('chat-box');
+const input=document.getElementById('user-input');
+const sendBtn=document.getElementById('send-btn');
 
-</div>
-</div>
-</section>
+const KB = {
+ mission: `Our Mission at AGCI is <span class="text-[#E8B94D] font-semibold">"Reaching out and discipling the lost for the kingdom of Christ"</span> — We go out to win souls and disciple them.`,
+ vision: `Our Vision is <span class="text-[#E8B94D] font-semibold">"To prepare and equip the saints for the works of the ministry and thereby edify the Body of Christ"</span> — Ephesians 4:12. We train believers to do ministry.`,
+ philosophy: `Our Philosophy is <span class="text-[#E8B94D] font-semibold">"In essentials, Non-compromise; in Non-essentials, Liberty and in All Things, LOVE"</span> — We stand firm on truth, allow freedom on opinions, but love rules all.`,
+ location: `We are located at <b>Agape God's Centre International (AGCI), Port Harcourt, Rivers State, Nigeria.</b><br><br>📍 Contact: info@agapegodcentre.org<br>📞 +234 800 AGCI • Google Maps: Search "AGCI Port Harcourt"`,
+ services: `AGCI Service Times:<br>
+- <b>Sunday Worship:</b> 8:00 AM - 11:30 AM<br>
+- <b>Bible Study:</b> Wednesday 5:30 PM<br>
+- <b>Prayer Meeting:</b> Friday 5:30 PM<br>
+- <b>Youth Service:</b> Saturday 4:00 PM<br>
+- <b>Location:</b> Port Harcourt, Rivers State`,
+ beliefs: `What AGCI Believes:<br>
+- The Bible is inspired Word of God<br>
+- Salvation through Jesus Christ alone<br>
+- Baptism of the Holy Spirit<br>
+- Love as supreme ethic — "Where Love Leads and God Reigns"<br>
+- Discipleship and equipping saints for ministry`,
+ join: `How to Join AGCI:<br>
+1. Visit any Sunday service<br>
+2. Attend New Members Class<br>
+3. Join a cell fellowship / discipleship group<br>
+4. Serve in a department<br><br>Contact: info@agapegodcentre.org — We would love to have you!`,
+ bible: `Opening your Holy Bible...<br><br><a href="https://englishbible.agci.org.ng/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#E8B94D] text-[#2D0F44] text-xs font-bold"><i class="fas fa-book-bible"></i> Open English Bible - AGCI</a><br><br>Search any verse e.g. John 3:16, Genesis 1, Psalm 23`,
+ hymn: `Opening CAC Hymn Book English (1050 hymns)...<br><br><a href="https://agcihymneng.agci.org.ng/" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#E8B94D] text-[#2D0F44] text-xs font-bold"><i class="fas fa-music"></i> Open Hymn Book - 1050 Hymns</a><br><br>Search by number e.g. Hymn 1, or title "Great Shepherd"`,
+ library: `AGCI Library contains:<br>• <a href="https://englishbible.agci.org.ng/" class="text-[#E8B94D] underline">Holy Bible - New KJV</a><br>• <a href="https://agcihymneng.agci.org.ng/" class="text-[#E8B94D] underline">CAC Hymn Book English - 1050 Complete</a><br>• More books coming soon<br><br><a href="https://library.agci.org.ng/" class="text-[#E8B94D] underline">Open Library</a>`,
+ motto: `AGCI Motto: <b>"Where Love Leads and God Reigns"</b> — Love is our leadership culture.`
+};
+
+function addMessage(html,isUser){
+ const wrap=document.createElement('div');
+ wrap.className=`flex gap-3 max-w-3xl mx-auto ${isUser?'justify-end':''}`;
+ wrap.innerHTML=isUser?`<div class="user-bubble rounded-2xl rounded-tr-sm p-4 max-w-[80%]"><p class="text-sm">${html}</p></div>`:`<div class="w-9 h-9 rounded-full bg-gradient-to-br from-[#4B176E] to-[#C89C2E] flex items-center justify-center flex-shrink-0"><i class="fas fa-brain text-white text-sm"></i></div><div class="ai-bubble rounded-2xl rounded-tl-sm p-5 max-w-[85%]"><p class="text-gray-200 text-[13px] leading-relaxed">${html}</p></div>`;
+ chatBox.appendChild(wrap); chatBox.scrollTop=chatBox.scrollHeight;
+}
+
+function showTyping(){
+ const div=document.createElement('div');
+ div.id='typing';
+ div.className='flex gap-3 max-w-3xl mx-auto';
+ div.innerHTML=`<div class="w-9 h-9 rounded-full bg-gradient-to-br from-[#4B176E] to-[#C89C2E] flex items-center justify-center flex-shrink-0"><i class="fas fa-brain text-white text-sm"></i></div><div class="ai-bubble rounded-2xl rounded-tl-sm p-4 flex items-center gap-1"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>`;
+ chatBox.appendChild(div); chatBox.scrollTop=chatBox.scrollHeight;
+}
+function hideTyping(){document.getElementById('typing')?.remove();}
+
+function getSmartReply(q){
+ const s=q.toLowerCase();
+ if(s.match(/mission|purpose|why.*agci/)) return KB.mission + "<br><br>" + KB.vision;
+ if(s.match(/vision|philosophy|motto|love leads/)) return KB.vision + "<br><br>" + KB.philosophy + "<br><br>" + KB.motto;
+ if(s.match(/where|locate|address|port harcourt|contact/)) return KB.location;
+ if(s.match(/service|time|sunday|wednesday|bible study|prayer/)) return KB.services;
+ if(s.match(/believe|doctrine|faith|what.*agci.*believe/)) return KB.beliefs;
+ if(s.match(/join|member|new.*member|how.*become/)) return KB.join;
+ if(s.match(/bible|scripture|verse|john|genesis|psalm/)) return KB.bible;
+ if(s.match(/hymn|cac.*hymn|song.*book|1050|agcihymn/)) return KB.hymn;
+ if(s.match(/library|book|agci.*library/)) return KB.library;
+ if(s.match(/who.*you|what.*you|agci.*ai|modupe/)) return `I am <b>AGCI AI</b> — your intelligent guide for Agape God's Centre International. I know our mission, vision, philosophy, services, location, and I can open your Bible and Hymn Book for you.<br><br>${KB.mission}`;
+ if(s.match(/hello|hi|hey|good morning|good afternoon/)) return `Hello! 👋 Welcome to AGCI. I am AGCI AI. How can I help you today?<br><br>Try: "Open Bible", "Hymn 1", "Service times", "Mission"`;
+ return `At AGCI, <b>Where Love Leads and God Reigns</b>.<br><br>${KB.mission}<br><br>${KB.philosophy}<br><br>I can help with:<br>• Opening Bible <a href="https://englishbible.agci.org.ng/" class="text-[#E8B94D] underline">English Bible</a><br>• Hymn Book <a href="https://agcihymneng.agci.org.ng/" class="text-[#E8B94D] underline">1050 Hymns</a><br>• Service times, location, how to join<br><br>What would you like to know?`;
+}
+
+function send(){
+ const text=input.value.trim(); if(!text) return;
+ addMessage(text,true); input.value='';
+ showTyping();
+ setTimeout(()=>{hideTyping(); addMessage(getSmartReply(text),false);},700);
+}
+function askQuick(t){input.value=t;send();}
+sendBtn.addEventListener('click',send);
+input.addEventListener('keypress',e=>{if(e.key==='Enter') send();});
+</script>
 </body>
 </html>
